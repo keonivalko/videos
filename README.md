@@ -14,4 +14,20 @@ One folder per post, named by the day it goes up:
       cover.jpg
       caption.txt
 
+Each post folder also has a `post.md` that says when and where it goes:
+
+    when: 2026-11-08 18:00 MT
+    where: Instagram (Collab with @bloomfield.ai), Facebook, TikTok, YouTube Shorts
+    ready: no
+
+## Rules for whoever posts (Muse)
+- Only post folders that say `ready: yes`. Keoni flips that, or Claude does with his OK.
+- Post at the `when` time, to the places in `where`, with `caption.txt` and `cover.jpg`.
+- YouTube goes only to Keoni's personal channel (Keoni Valko | AI for Business), never the Bloomfield
+  one. Use the `youtube title` from `post.md`.
+- On Instagram, invite @bloomfield.ai as a collaborator when `where` says Collab.
+- Upload the clean `video.mp4` to every app. Never reuse a TikTok download (it has a watermark).
+- Never post anything that isn't in this repo.
+- After posting, add `posted:` with the date and the links to that folder's `post.md`.
+
 The videos are made in the Bloomfield AI Solutions video workshop.
