@@ -1,6 +1,9 @@
 when: 2026-12-01 12:00 MT
 where: YouTube Shorts (Keoni Valko | AI for Business channel only), TikTok, LinkedIn (Keoni's profile)
-not here: Instagram. Keoni already has it saved as an Instagram draft (collab with @bloomfield.ai) and posts and pins it himself.
+not here: Instagram. Keoni posts and pins it himself (collab with @bloomfield.ai).
+instagram: 2026-12-01 18:00 MT (moved from 12:00 on 12-01: the first viewers are his college friends, who scroll after
+class). Caption and hashtags: caption.txt, word for word (#medspa #smallbusiness #aiforsmallbusiness). He also shares it
+to his Story and from his main account. YouTube, TikTok and LinkedIn stay at 12:00 MT.
 facebook: ask Keoni first. Skip it if his Instagram post already shares to Facebook.
 ready: yes
 
