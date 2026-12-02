@@ -20,6 +20,9 @@ Each post folder also has a `post.md` that says when and where it goes:
     where: Instagram (Collab with @bloomfield.ai), Facebook, TikTok, YouTube Shorts
     ready: no
 
+`brand/` holds account pictures, not posts: `brand/bloomfield-profile-pic/` is Bloomfield's profile
+picture (its README says where it goes).
+
 ## Rules for whoever posts (Muse)
 - Only post folders that say `ready: yes`. Keoni flips that, or Claude does with his OK.
 - Post at the `when` time, to the places in `where`, with `caption.txt` and `cover.jpg`.
